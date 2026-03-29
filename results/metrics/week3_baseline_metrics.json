@@ -1,0 +1,5 @@
+{
+    "train_accuracy": 0.9970981256890848,
+    "validation_accuracy": 0.9956342276551834,
+    "test_accuracy": 0.7979950319375444
+}
