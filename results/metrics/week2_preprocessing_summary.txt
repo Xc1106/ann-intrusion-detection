@@ -1,0 +1,15 @@
+WEEK 2 PREPROCESSING SUMMARY
+==================================================
+
+Processed train shape: (125973, 123)
+Processed test shape: (22544, 123)
+
+Train label distribution:
+label
+0    67343
+1    58630
+
+Test label distribution:
+label
+1    12833
+0     9711
