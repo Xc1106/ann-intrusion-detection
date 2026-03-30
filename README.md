@@ -70,5 +70,27 @@ Outputs generated:
 - classification report
 - baseline training loss curve
 
+
+## Week 4 update
+This stage focused on evaluating the baseline ANN model in more detail.
+
+The baseline model was assessed using:
+- confusion matrix
+- precision
+- recall
+- F1-score
+- classification report
+
+Outputs generated in this stage:
+- confusion matrix figure
+- evaluation summary JSON file
+- prediction distribution summary
+- extended classification report
+
+
+
+
+
+
 ## Notes
 This repository is being developed incrementally as part of the ANN project workflow. Later stages will include deeper evaluation, model improvement, and further comparison of performance.
