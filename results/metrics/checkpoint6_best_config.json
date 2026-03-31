@@ -1,0 +1,14 @@
+{
+    "config_name": "smaller_regularised",
+    "hidden_layer_sizes": "(32,)",
+    "alpha": 0.001,
+    "learning_rate_init": 0.001,
+    "max_iter": 180,
+    "iterations_used": 48,
+    "train_accuracy": 0.9960308710033076,
+    "validation_accuracy": 0.9948404508652167,
+    "test_accuracy": 0.809528034066714,
+    "precision": 0.9695370064885076,
+    "recall": 0.6869788825683784,
+    "f1_score": 0.804159445407279
+}

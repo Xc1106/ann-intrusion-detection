@@ -1,0 +1,23 @@
+CHECKPOINT 6 - REGULARISATION AND TUNING SUMMARY
+======================================================================
+
+        config_name hidden_layer_sizes  alpha  learning_rate_init  max_iter  iterations_used  train_accuracy  validation_accuracy  test_accuracy  precision   recall  f1_score
+smaller_regularised              (32,) 0.0010              0.0010       180               48        0.996031             0.994840       0.809528   0.969537 0.686979  0.804159
+        stronger_l2              (64,) 0.0010              0.0010       180               43        0.996913             0.996190       0.804915   0.944743 0.698122  0.802922
+      baseline_like              (64,) 0.0001              0.0010       180               43        0.997098             0.995634       0.797995   0.931963 0.695940  0.796842
+       strongest_l2          (128, 64) 0.0050              0.0005       220               23        0.995396             0.994523       0.803007   0.972310 0.673108  0.795506
+ deeper_regularised          (128, 64) 0.0010              0.0005       220               23        0.995352             0.994840       0.800169   0.971788 0.668355  0.792003
+
+Best configuration based on F1-score:
+config_name: smaller_regularised
+hidden_layer_sizes: (32,)
+alpha: 0.001
+learning_rate_init: 0.001
+max_iter: 180
+iterations_used: 48
+train_accuracy: 0.9960308710033076
+validation_accuracy: 0.9948404508652167
+test_accuracy: 0.809528034066714
+precision: 0.9695370064885076
+recall: 0.6869788825683784
+f1_score: 0.804159445407279

@@ -88,9 +88,47 @@ Outputs generated in this stage:
 - extended classification report
 
 
+## Checkpoint 5 - First Model Improvement
+This stage focused on improving the first baseline ANN model.
 
+The updated model introduced:
+- a deeper architecture with two hidden layers
+- stronger regularisation
+- a more conservative learning rate
 
+A direct comparison was carried out between the baseline and improved ANN models using:
+- test accuracy
+- precision
+- recall
+- F1-score
 
+Outputs generated in this stage:
+- baseline and improved metrics files
+- baseline and improved classification reports
+- model comparison summary
+- model comparison figure
+
+## Checkpoint 6 - Regularisation and Tuning
+This stage focused on testing different ANN configurations to examine the effect of regularisation and parameter tuning.
+
+The experiment compared several configurations with changes in:
+- hidden layer size
+- L2 regularisation strength (alpha)
+- learning rate
+
+The models were compared using:
+- validation accuracy
+- test accuracy
+- precision
+- recall
+- F1-score
+
+Outputs generated in this stage:
+- tuning results table
+- best configuration JSON file
+- tuning summary text file
+- accuracy comparison figure
+- metric comparison figure
 
 ## Notes
 This repository is being developed incrementally as part of the ANN project workflow. Later stages will include deeper evaluation, model improvement, and further comparison of performance.
