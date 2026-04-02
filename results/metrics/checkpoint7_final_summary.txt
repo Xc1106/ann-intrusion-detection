@@ -1,0 +1,16 @@
+CHECKPOINT 7 - FINAL MODEL COMPARISON
+======================================================================
+
+       model  train_accuracy  validation_accuracy  test_accuracy  precision   recall  f1_score
+Baseline ANN        0.997098             0.995634       0.797995        NaN      NaN       NaN
+Improved ANN        0.998157             0.998095       0.791031   0.924170 0.689472  0.789753
+   Tuned ANN        0.996031             0.994840       0.809528   0.969537 0.686979  0.804159
+
+Best model based on test accuracy:
+model: Tuned ANN
+train_accuracy: 0.9960308710033076
+validation_accuracy: 0.9948404508652167
+test_accuracy: 0.809528034066714
+precision: 0.9695370064885076
+recall: 0.6869788825683784
+f1_score: 0.804159445407279
