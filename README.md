@@ -1,24 +1,62 @@
 # ANN Intrusion Detection
 
-This project applies an Artificial Neural Network (ANN) to intrusion detection in cybersecurity using the NSL-KDD dataset.
+This project applies Artificial Neural Network (ANN) models to binary intrusion detection in cybersecurity using the NSL-KDD dataset.
 
-The project currently focuses on binary classification, where network traffic records are grouped into:
+The coursework is based on the case study of intrusion detection in cybersecurity, where the main objective is to preprocess the dataset, train ANN models, and evaluate detection performance.
+
+## Project overview
+The project focuses on binary classification, where network traffic records are grouped into:
 - normal
 - attack
 
+The repository has been developed incrementally to support the coursework report, GitHub assessment requirements, and final presentation.
+
 ## Repository structure
-- `data/raw`: original dataset files
-- `data/processed`: processed dataset files
-- `src`: source code
-- `notebooks`: exploratory analysis
-- `results/figures`: generated figures
-- `results/metrics`: generated summaries and metrics
+- `data/raw` - original dataset files
+- `data/processed` - processed dataset files stored locally
+- `src` - source code for loading data, EDA, preprocessing, training, evaluation, and tuning
+- `results/figures` - generated figures
+- `results/metrics` - generated summaries, metrics, and reports
+- `notebooks` - optional exploratory files
 
 ## Dataset files
-The NSL-KDD dataset files are stored locally and should be placed in:
+The NSL-KDD dataset files should be placed locally in:
 
 - `data/raw/KDDTrain+.txt`
 - `data/raw/KDDTest+.txt`
+
+## Coursework workflow
+The project is being developed in two coursework directions:
+
+- **Part A (Human-Guided ANN Model)**  
+  Initial dataset preparation, baseline ANN design, implementation, and evaluation.
+
+- **Part B (GenAI-Assisted ANN Development)**  
+  Model improvement, tuning experiments, and structured comparison of results.
+
+## How to run
+Recommended workflow:
+
+1. Run dataset loading and inspection:
+   - `python src/load_data.py`
+
+2. Run exploratory data analysis:
+   - `python src/eda.py`
+
+3. Run preprocessing:
+   - `python src/preprocess.py`
+
+4. Run baseline ANN model:
+   - `python src/train_baseline.py`
+
+5. Run baseline ANN evaluation:
+   - `python src/evaluate_baseline.py`
+
+6. Run first model improvement:
+   - `python src/compare_baseline_improved.py`
+
+7. Run regularisation and tuning:
+   - `python src/tune_regularisation.py`
 
 ## Current progress
 - project setup
@@ -28,11 +66,12 @@ The NSL-KDD dataset files are stored locally and should be placed in:
 - binary label preprocessing
 - categorical encoding and feature scaling
 - baseline ANN / MLP model training
-- baseline evaluation with train, validation, and test accuracy
+- baseline ANN evaluation
+- first model improvement
+- regularisation and tuning
 
 ## Week 1 update
-This stage focused on setting up the project repository and loading the NSL-KDD dataset.
-A data loading script was implemented to inspect the training and testing files, display dataset structure, and save a basic dataset summary.
+This stage focused on setting up the project repository and loading the NSL-KDD dataset. A data loading script was implemented to inspect the training and testing files, display dataset structure, and save a basic dataset summary.
 
 Completed tasks:
 - repository setup
@@ -41,35 +80,34 @@ Completed tasks:
 - summary file generation
 
 ## Week 2 update
-This stage focused on exploratory data analysis and preprocessing.
-The raw NSL-KDD dataset was inspected to understand label distributions, protocol types, service categories, and numerical feature behaviour.
+This stage focused on exploratory data analysis and preprocessing. The raw NSL-KDD dataset was inspected to understand label distributions, protocol types, service categories, and numerical feature behaviour.
 
 Preprocessing steps completed:
 - binary conversion of labels (normal vs attack)
 - one-hot encoding for categorical features
 - standardisation of input features
-- processed datasets saved for model training
+- processed datasets saved locally for model training
 
 Files produced in this stage:
 - EDA summary file
 - label and feature distribution figures
-- processed training and testing datasets
+- preprocessing summary file
 
 ## Week 3 update
 This stage introduced the first baseline ANN model for binary intrusion detection.
 
-The processed NSL-KDD dataset was used to train a simple multilayer perceptron with:
+The processed NSL-KDD dataset was used to train a simple multilayer perceptron (MLP) with:
 - one hidden layer
 - ReLU activation
 - Adam optimiser
 - early stopping
 - L2 regularisation through alpha
 
-Outputs generated:
+Outputs generated in this stage:
 - train, validation, and test accuracy
 - classification report
+- baseline metrics JSON file
 - baseline training loss curve
-
 
 ## Week 4 update
 This stage focused on evaluating the baseline ANN model in more detail.
@@ -86,7 +124,6 @@ Outputs generated in this stage:
 - evaluation summary JSON file
 - prediction distribution summary
 - extended classification report
-
 
 ## Checkpoint 5 - First Model Improvement
 This stage focused on improving the first baseline ANN model.
@@ -113,7 +150,7 @@ This stage focused on testing different ANN configurations to examine the effect
 
 The experiment compared several configurations with changes in:
 - hidden layer size
-- L2 regularisation strength (alpha)
+- L2 regularisation strength (`alpha`)
 - learning rate
 
 The models were compared using:
@@ -130,5 +167,15 @@ Outputs generated in this stage:
 - accuracy comparison figure
 - metric comparison figure
 
+## Key outputs
+Important generated outputs include:
+- dataset summary files
+- EDA figures
+- preprocessing summaries
+- baseline ANN results
+- confusion matrix and evaluation summaries
+- improved model comparison files
+- tuning results and best configuration files
+
 ## Notes
-This repository is being developed incrementally as part of the ANN project workflow. Later stages will include deeper evaluation, model improvement, and further comparison of performance.
+This repository is being developed incrementally as part of the 6009CMD Artificial Neural Networks coursework. Later stages will include final comparison, reflective discussion, report alignment, and final repository cleanup.
