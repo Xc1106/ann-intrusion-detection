@@ -35,7 +35,6 @@ The project is being developed in two coursework directions:
   Model improvement, tuning experiments, and structured comparison of results.
 
 ## How to run
-Recommended workflow:
 
 1. Run dataset loading and inspection:
    - `python src/load_data.py`
