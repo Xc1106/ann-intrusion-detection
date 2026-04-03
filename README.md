@@ -176,5 +176,27 @@ Important generated outputs include:
 - improved model comparison files
 - tuning results and best configuration files
 
+## Checkpoint 7 - Final Result Comparison and Analysis
+This stage focused on comparing the main ANN models developed in the project.
+
+The following models were summarised and compared:
+- baseline ANN
+- improved ANN
+- tuned ANN
+
+The final comparison included:
+- train, validation, and test accuracy
+- precision
+- recall
+- F1-score
+
+Outputs generated in this stage:
+- final comparison CSV file
+- final summary text file
+- final accuracy comparison figure
+- final metric comparison figure
+
+
+
 ## Notes
 This repository is being developed incrementally as part of the 6009CMD Artificial Neural Networks coursework. Later stages will include final comparison, reflective discussion, report alignment, and final repository cleanup.
