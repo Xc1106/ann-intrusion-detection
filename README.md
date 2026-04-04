@@ -196,6 +196,16 @@ Outputs generated in this stage:
 - final accuracy comparison figure
 - final metric comparison figure
 
+## Checkpoint 8 - Uncertainty and Ambiguity Analysis
+This stage focused on identifying uncertain or potentially ambiguous predictions made by the ANN model.
+
+The best tuned ANN configuration was used to generate prediction probabilities on the test set. Confidence values were derived from the distance between predicted probabilities and the decision boundary.
+
+This stage produced:
+- an uncertainty summary file
+- a list of the most uncertain prediction samples
+- a confidence distribution histogram
+
 
 
 ## Notes

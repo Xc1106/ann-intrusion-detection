@@ -1,0 +1,15 @@
+CHECKPOINT 8 - UNCERTAINTY / AMBIGUITY ANALYSIS
+======================================================================
+
+Test accuracy: 0.8095
+Precision: 0.9695
+Recall: 0.6870
+F1-score: 0.8042
+
+Low-confidence threshold: 0.20
+Number of low-confidence predictions: 171
+Ratio of low-confidence predictions: 0.0076
+
+Interpretation:
+Predictions with confidence values close to 0 indicate outputs near the decision boundary.
+These samples can be treated as ambiguous or potentially misclassified cases.
