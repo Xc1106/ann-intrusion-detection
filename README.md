@@ -206,6 +206,20 @@ This stage produced:
 - a list of the most uncertain prediction samples
 - a confidence distribution histogram
 
+## Final repository notes
+The repository is organised to support the coursework workflow from dataset preparation to model comparison and uncertainty analysis.
+
+The codebase includes:
+- shared scripts for loading, EDA, and preprocessing
+- Part A baseline ANN scripts
+- Part B improvement, tuning, comparison, and uncertainty analysis scripts
+
+The results folder contains:
+- EDA outputs
+- baseline and evaluation outputs
+- tuning outputs
+- final comparison files
+- uncertainty analysis files
 
 
 ## Notes
